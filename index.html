@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taxaccan - Tax & Accounting Services in Montreal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            font-weight: 300;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            line-height: 1.8;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: #1e3a8a;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        /* About Section */
+        .about {
+            padding: 80px 20px;
+            background: #f8fafc;
+        }
+
+        .about h2 {
+            font-size: 2.5rem;
+            color: #1e3a8a;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            line-height: 1.9;
+        }
+
+        .about-content p {
+            margin-bottom: 20px;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 80px 20px;
+            background: white;
+        }
+
+        .services h2 {
+            font-size: 2.5rem;
+            color: #1e3a8a;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            background: #f8fafc;
+            padding: 40px 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Why Choose Us Section */
+        .why-choose {
+            padding: 80px 20px;
+            background: #1e3a8a;
+            color: white;
+        }
+
+        .why-choose h2 {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature {
+            text-align: center;
+        }
+
+        .feature h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .feature p {
+            line-height: 1.8;
+            opacity: 0.9;
+        }
+
+        /* Mission Vision Section */
+        .mission-vision {
+            padding: 80px 20px;
+            background: #f8fafc;
+        }
+
+        .mv-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 50px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .mv-card {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .mv-card h3 {
+            font-size: 2rem;
+            color: #1e3a8a;
+            margin-bottom: 20px;
+        }
+
+        .mv-card p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 80px 20px;
+            background: white;
+        }
+
+        .contact h2 {
+            font-size: 2.5rem;
+            color: #1e3a8a;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .contact-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .contact-info {
+            background: #f8fafc;
+            padding: 40px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .contact-info h3 {
+            font-size: 1.8rem;
+            color: #1e3a8a;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            font-size: 1.1rem;
+            margin: 10px 0;
+            color: #555;
+        }
+
+        .contact-info a {
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1e3a8a;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.2rem;
+            }
+
+            .mv-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services h2, .about h2, .why-choose h2, .contact h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Taxaccan</h1>
+            <p class="subtitle">Tax & Accounting Services in Montreal</p>
+            <p>Taxaccan is a trusted Canadian accounting firm serving small to medium-sized businesses throughout Montreal and Quebec. We understand the unique challenges facing entrepreneurs and business owners, and we're committed to providing personalized solutions that drive your success.</p>
+            <a href="#contact" class="cta-button">Get Started Today</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <h2>About Taxaccan</h2>
+            <div class="about-content">
+                <p>At Taxaccan, we specialize in serving small to medium-sized businesses throughout Montreal. We realize that the path of the small-business owner can be filled with challenges, and we are committed to making a difference, seeing beyond your challenges to provide the right solutions.</p>
+                <p>We strive to understand our clients' needs, their businesses, and the environments they operate within. Putting ourselves in our client's shoes enables us to provide tailored, quality solutions and value for money. We aim to give you top-tier advice while providing personalized service.</p>
+                <p>We believe in the value of relationships. We are committed to providing close, personal attention to our clients. We view every client relationship as a partnership and truly believe that our success is a result of your success.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Bookkeeping</h3>
+                    <p>Professional bookkeeping services to keep your financial records accurate and up-to-date. We handle everything from accounts payable to financial reporting.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📋</div>
+                    <h3>Tax Preparation</h3>
+                    <p>Expert tax preparation for individuals and businesses. We ensure compliance with Canadian tax regulations while maximizing your deductions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💼</div>
+                    <h3>Business Accounting</h3>
+                    <p>Comprehensive accounting solutions tailored for small and medium-sized businesses, including financial statements and business advisory.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💰</div>
+                    <h3>Payroll Services</h3>
+                    <p>Efficient payroll processing to ensure your employees are paid accurately and on time, with full compliance to Quebec and federal regulations.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📈</div>
+                    <h3>Financial Planning</h3>
+                    <p>Strategic financial planning and consulting to help your business grow and achieve its long-term objectives.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔍</div>
+                    <h3>Tax Planning</h3>
+                    <p>Proactive tax planning strategies to minimize your tax liability and optimize your financial position throughout the year.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose">
+        <div class="container">
+            <h2>Why Choose Taxaccan?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <h3>Expertise</h3>
+                    <p>Our team brings years of experience in Canadian accounting and tax regulations, with specialized knowledge in Quebec's unique requirements.</p>
+                </div>
+                <div class="feature">
+                    <h3>Responsiveness</h3>
+                    <p>By combining our expertise and experience, each client receives close personal and professional attention. We're always here when you need us.</p>
+                </div>
+                <div class="feature">
+                    <h3>Quality Service</h3>
+                    <p>Our clients experience peace of mind knowing that our services deliver everything they need for success. We're dedicated to excellence in every engagement.</p>
+                </div>
+                <div class="feature">
+                    <h3>Local Understanding</h3>
+                    <p>As a Montreal-based firm, we understand the local business environment and the specific needs of Quebec entrepreneurs and businesses.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section class="mission-vision">
+        <div class="container">
+            <div class="mv-grid">
+                <div class="mv-card">
+                    <h3>Our Vision</h3>
+                    <p>Our vision at Taxaccan is to be known in the Montreal business and residential community as an accounting firm that provides high-quality service and to become the number one choice for our clients seeking trusted financial guidance.</p>
+                </div>
+                <div class="mv-card">
+                    <h3>Our Mission</h3>
+                    <p>Our mission at Taxaccan is to provide high-quality and affordable accounting and tax services while being responsive to our clients' needs. We are committed to building lasting relationships based on trust, integrity, and exceptional results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Taxaccan</h3>
+                    <p><strong>Tax & Accounting Services</strong></p>
+                    <p>Montreal, Quebec</p>
+                    <p>Phone: <a href="tel:+15141234567">(514) 123-4567</a></p>
+                    <p>Email: <a href="mailto:info@taxaccan.com">info@taxaccan.com</a></p>
+                </div>
+                <p style="font-size: 1.1rem; color: #666;">Ready to simplify your accounting and tax needs? Contact us today for a free consultation and discover how Taxaccan can help your business thrive.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Taxaccan. All rights reserved. | Tax & Accounting Services in Montreal, Quebec</p>
+        </div>
+    </footer>
+</body>
+</html>
