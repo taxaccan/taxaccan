@@ -17,147 +17,207 @@
             color: #333;
         }
 
-        .container {
-            max-width: 1200px;
+        /* Compact Header */
+        .header {
+            background: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 15px 0;
+        }
+
+        .header-content {
+            max-width: 1400px;
             margin: 0 auto;
-            padding: 0 20px;
+            padding: 0 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
         }
 
-        /* Hero Section */
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1e3a8a;
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-menu a {
+            color: #333;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        .nav-menu a:hover {
+            color: #3b82f6;
+        }
+
+        .contact-header {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        /* Hero Section with Image */
         .hero {
-            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
-            color: white;
-            padding: 80px 20px;
-            text-align: center;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            max-width: 1400px;
+            margin: 0 auto;
+            min-height: 500px;
+            align-items: center;
         }
 
-        .hero h1 {
-            font-size: 3rem;
-            margin-bottom: 20px;
+        .hero-text {
+            padding: 40px 60px;
+        }
+
+        .hero-text h1 {
+            font-size: 2.5rem;
+            color: #1e3a8a;
+            margin-bottom: 15px;
             font-weight: 700;
         }
 
-        .hero .subtitle {
-            font-size: 1.5rem;
-            margin-bottom: 15px;
-            font-weight: 300;
+        .hero-text .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 20px;
         }
 
-        .hero p {
-            font-size: 1.1rem;
-            max-width: 800px;
-            margin: 0 auto 30px;
-            line-height: 1.8;
+        .hero-text p {
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 25px;
+            color: #555;
+        }
+
+        .hero-image {
+            background: linear-gradient(135deg, rgba(30, 58, 138, 0.9), rgba(59, 130, 246, 0.8)), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect fill="%231e3a8a" width="800" height="600"/><text x="400" y="280" text-anchor="middle" font-size="48" fill="white" font-family="Arial">Accounting</text><text x="400" y="340" text-anchor="middle" font-size="48" fill="white" font-family="Arial">Excellence</text></svg>');
+            background-size: cover;
+            background-position: center;
+            height: 100%;
+            min-height: 500px;
         }
 
         .cta-button {
             display: inline-block;
-            background: white;
-            color: #1e3a8a;
-            padding: 15px 40px;
+            background: #1e3a8a;
+            color: white;
+            padding: 12px 35px;
             text-decoration: none;
-            border-radius: 50px;
+            border-radius: 5px;
             font-weight: 600;
-            font-size: 1.1rem;
-            transition: transform 0.3s, box-shadow 0.3s;
+            font-size: 1rem;
+            transition: background 0.3s;
         }
 
         .cta-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            background: #3b82f6;
         }
 
-        /* About Section */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        /* Compact About Section */
         .about {
-            padding: 80px 20px;
+            padding: 50px 40px;
             background: #f8fafc;
         }
 
         .about h2 {
-            font-size: 2.5rem;
+            font-size: 2rem;
+            color: #1e3a8a;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        /* Compact Services Section */
+        .services {
+            padding: 50px 40px;
+            background: white;
+        }
+
+        .services h2 {
+            font-size: 2rem;
             color: #1e3a8a;
             margin-bottom: 30px;
             text-align: center;
         }
 
-        .about-content {
-            max-width: 900px;
-            margin: 0 auto;
-            font-size: 1.1rem;
-            line-height: 1.9;
-        }
-
-        .about-content p {
-            margin-bottom: 20px;
-        }
-
-        /* Services Section */
-        .services {
-            padding: 80px 20px;
-            background: white;
-        }
-
-        .services h2 {
-            font-size: 2.5rem;
-            color: #1e3a8a;
-            margin-bottom: 50px;
-            text-align: center;
-        }
-
         .services-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
             max-width: 1200px;
             margin: 0 auto;
         }
 
         .service-card {
             background: #f8fafc;
-            padding: 40px 30px;
-            border-radius: 10px;
+            padding: 25px 20px;
+            border-radius: 8px;
             text-align: center;
             transition: transform 0.3s, box-shadow 0.3s;
         }
 
         .service-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
         }
 
         .service-icon {
-            font-size: 3rem;
-            margin-bottom: 20px;
+            font-size: 2.5rem;
+            margin-bottom: 12px;
         }
 
         .service-card h3 {
-            font-size: 1.5rem;
+            font-size: 1.2rem;
             color: #1e3a8a;
-            margin-bottom: 15px;
+            margin-bottom: 10px;
         }
 
         .service-card p {
             color: #666;
-            line-height: 1.7;
+            font-size: 0.95rem;
+            line-height: 1.6;
         }
 
-        /* Why Choose Us Section */
+        /* Compact Why Choose Section */
         .why-choose {
-            padding: 80px 20px;
+            padding: 50px 40px;
             background: #1e3a8a;
             color: white;
         }
 
         .why-choose h2 {
-            font-size: 2.5rem;
-            margin-bottom: 50px;
+            font-size: 2rem;
+            margin-bottom: 30px;
             text-align: center;
         }
 
         .features-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 40px;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
             max-width: 1200px;
             margin: 0 auto;
         }
@@ -167,84 +227,52 @@
         }
 
         .feature h3 {
-            font-size: 1.5rem;
-            margin-bottom: 15px;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
             font-weight: 600;
         }
 
         .feature p {
-            line-height: 1.8;
+            font-size: 0.95rem;
+            line-height: 1.6;
             opacity: 0.9;
         }
 
-        /* Mission Vision Section */
-        .mission-vision {
-            padding: 80px 20px;
+        /* Compact Contact Section */
+        .contact {
+            padding: 50px 40px;
             background: #f8fafc;
         }
 
-        .mv-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-            gap: 50px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .mv-card {
-            background: white;
-            padding: 40px;
-            border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
-        }
-
-        .mv-card h3 {
+        .contact h2 {
             font-size: 2rem;
             color: #1e3a8a;
-            margin-bottom: 20px;
-        }
-
-        .mv-card p {
-            font-size: 1.1rem;
-            line-height: 1.8;
-            color: #555;
-        }
-
-        /* Contact Section */
-        .contact {
-            padding: 80px 20px;
-            background: white;
-        }
-
-        .contact h2 {
-            font-size: 2.5rem;
-            color: #1e3a8a;
-            margin-bottom: 50px;
+            margin-bottom: 30px;
             text-align: center;
         }
 
         .contact-content {
-            max-width: 800px;
+            max-width: 700px;
             margin: 0 auto;
             text-align: center;
         }
 
         .contact-info {
-            background: #f8fafc;
-            padding: 40px;
-            border-radius: 10px;
-            margin-bottom: 30px;
-        }
-
-        .contact-info h3 {
-            font-size: 1.8rem;
-            color: #1e3a8a;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
             margin-bottom: 20px;
         }
 
+        .contact-info h3 {
+            font-size: 1.5rem;
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+
         .contact-info p {
-            font-size: 1.1rem;
-            margin: 10px 0;
+            font-size: 1rem;
+            margin: 8px 0;
             color: #555;
         }
 
@@ -258,91 +286,125 @@
             text-decoration: underline;
         }
 
-        /* Footer */
+        /* Compact Footer */
         .footer {
             background: #1e3a8a;
             color: white;
-            padding: 30px 20px;
+            padding: 20px;
             text-align: center;
+            font-size: 0.9rem;
         }
 
         /* Responsive */
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 2rem;
-            }
-
-            .hero .subtitle {
-                font-size: 1.2rem;
-            }
-
-            .mv-grid {
+        @media (max-width: 968px) {
+            .hero {
                 grid-template-columns: 1fr;
             }
 
-            .services h2, .about h2, .why-choose h2, .contact h2 {
+            .hero-image {
+                min-height: 300px;
+            }
+
+            .hero-text {
+                padding: 30px;
+            }
+
+            .hero-text h1 {
                 font-size: 2rem;
+            }
+
+            .header-content {
+                padding: 0 20px;
+            }
+
+            .contact-header {
+                display: none;
+            }
+
+            .nav-menu {
+                gap: 15px;
+                font-size: 0.9rem;
+            }
+
+            .container, .about, .services, .why-choose, .contact {
+                padding: 30px 20px;
             }
         }
     </style>
 </head>
 <body>
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
+    <!-- Compact Header -->
+    <header class="header">
+        <div class="header-content">
+            <a href="#" class="logo">Taxaccan</a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="contact-header">
+                (514) 123-4567
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Image -->
+    <section class="hero" id="home">
+        <div class="hero-text">
             <h1>Taxaccan</h1>
             <p class="subtitle">Tax & Accounting Services in Montreal</p>
-            <p>Taxaccan is a trusted Canadian accounting firm serving small to medium-sized businesses throughout Montreal and Quebec. We understand the unique challenges facing entrepreneurs and business owners, and we're committed to providing personalized solutions that drive your success.</p>
-            <a href="#contact" class="cta-button">Get Started Today</a>
+            <p>We specialize in serving small to medium-sized businesses throughout Montreal and Quebec. Professional accounting solutions tailored to your business needs.</p>
+            <a href="#contact" class="cta-button">Get Started</a>
         </div>
+        <div class="hero-image"></div>
     </section>
 
     <!-- About Section -->
-    <section class="about">
+    <section class="about" id="about">
         <div class="container">
             <h2>About Taxaccan</h2>
-            <div class="about-content">
-                <p>At Taxaccan, we specialize in serving small to medium-sized businesses throughout Montreal. We realize that the path of the small-business owner can be filled with challenges, and we are committed to making a difference, seeing beyond your challenges to provide the right solutions.</p>
-                <p>We strive to understand our clients' needs, their businesses, and the environments they operate within. Putting ourselves in our client's shoes enables us to provide tailored, quality solutions and value for money. We aim to give you top-tier advice while providing personalized service.</p>
-                <p>We believe in the value of relationships. We are committed to providing close, personal attention to our clients. We view every client relationship as a partnership and truly believe that our success is a result of your success.</p>
-            </div>
+            <p>At Taxaccan, we realize that the path of the small-business owner can be filled with challenges, and we are committed to making a difference by providing the right solutions.</p>
+            <p>We strive to understand our clients' needs, their businesses, and the environments they operate within. We view every client relationship as a partnership and truly believe that our success is a result of your success.</p>
         </div>
     </section>
 
     <!-- Services Section -->
-    <section class="services">
+    <section class="services" id="services">
         <div class="container">
             <h2>Our Services</h2>
             <div class="services-grid">
                 <div class="service-card">
                     <div class="service-icon">📊</div>
                     <h3>Bookkeeping</h3>
-                    <p>Professional bookkeeping services to keep your financial records accurate and up-to-date. We handle everything from accounts payable to financial reporting.</p>
+                    <p>Professional bookkeeping services to keep your financial records accurate and up-to-date.</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">📋</div>
                     <h3>Tax Preparation</h3>
-                    <p>Expert tax preparation for individuals and businesses. We ensure compliance with Canadian tax regulations while maximizing your deductions.</p>
+                    <p>Expert tax preparation for individuals and businesses with full compliance.</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">💼</div>
                     <h3>Business Accounting</h3>
-                    <p>Comprehensive accounting solutions tailored for small and medium-sized businesses, including financial statements and business advisory.</p>
+                    <p>Comprehensive accounting solutions for small and medium-sized businesses.</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">💰</div>
                     <h3>Payroll Services</h3>
-                    <p>Efficient payroll processing to ensure your employees are paid accurately and on time, with full compliance to Quebec and federal regulations.</p>
+                    <p>Efficient payroll processing with compliance to Quebec and federal regulations.</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">📈</div>
                     <h3>Financial Planning</h3>
-                    <p>Strategic financial planning and consulting to help your business grow and achieve its long-term objectives.</p>
+                    <p>Strategic financial planning to help your business grow and succeed.</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">🔍</div>
                     <h3>Tax Planning</h3>
-                    <p>Proactive tax planning strategies to minimize your tax liability and optimize your financial position throughout the year.</p>
+                    <p>Proactive strategies to minimize your tax liability and optimize finances.</p>
                 </div>
             </div>
         </div>
@@ -355,35 +417,19 @@
             <div class="features-grid">
                 <div class="feature">
                     <h3>Expertise</h3>
-                    <p>Our team brings years of experience in Canadian accounting and tax regulations, with specialized knowledge in Quebec's unique requirements.</p>
+                    <p>Years of experience in Canadian accounting and tax regulations with specialized Quebec knowledge.</p>
                 </div>
                 <div class="feature">
                     <h3>Responsiveness</h3>
-                    <p>By combining our expertise and experience, each client receives close personal and professional attention. We're always here when you need us.</p>
+                    <p>Each client receives close personal and professional attention when you need us.</p>
                 </div>
                 <div class="feature">
                     <h3>Quality Service</h3>
-                    <p>Our clients experience peace of mind knowing that our services deliver everything they need for success. We're dedicated to excellence in every engagement.</p>
+                    <p>Peace of mind knowing our services deliver everything you need for success.</p>
                 </div>
                 <div class="feature">
                     <h3>Local Understanding</h3>
-                    <p>As a Montreal-based firm, we understand the local business environment and the specific needs of Quebec entrepreneurs and businesses.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Mission & Vision Section -->
-    <section class="mission-vision">
-        <div class="container">
-            <div class="mv-grid">
-                <div class="mv-card">
-                    <h3>Our Vision</h3>
-                    <p>Our vision at Taxaccan is to be known in the Montreal business and residential community as an accounting firm that provides high-quality service and to become the number one choice for our clients seeking trusted financial guidance.</p>
-                </div>
-                <div class="mv-card">
-                    <h3>Our Mission</h3>
-                    <p>Our mission at Taxaccan is to provide high-quality and affordable accounting and tax services while being responsive to our clients' needs. We are committed to building lasting relationships based on trust, integrity, and exceptional results.</p>
+                    <p>Montreal-based firm with deep understanding of local business environment.</p>
                 </div>
             </div>
         </div>
@@ -401,7 +447,7 @@
                     <p>Phone: <a href="tel:+15141234567">(514) 123-4567</a></p>
                     <p>Email: <a href="mailto:info@taxaccan.com">info@taxaccan.com</a></p>
                 </div>
-                <p style="font-size: 1.1rem; color: #666;">Ready to simplify your accounting and tax needs? Contact us today for a free consultation and discover how Taxaccan can help your business thrive.</p>
+                <p style="color: #666;">Contact us today for a free consultation and discover how Taxaccan can help your business thrive.</p>
             </div>
         </div>
     </section>
